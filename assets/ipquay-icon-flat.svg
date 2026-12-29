@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024" role="img" aria-label="IPquay">
+  <defs>
+    <linearGradient id="iq-bg" x1="12%" y1="6%" x2="88%" y2="94%">
+      <stop offset="0%" stop-color="#FF911C"/>
+      <stop offset="48%" stop-color="#F96105"/>
+      <stop offset="100%" stop-color="#DF3B02"/>
+    </linearGradient>
+    <radialGradient id="iq-glow" cx="28%" cy="22%" r="68%">
+      <stop offset="0%" stop-color="#FFB347" stop-opacity="0.34"/>
+      <stop offset="55%" stop-color="#FF7A14" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#9A1400" stop-opacity="0.16"/>
+    </radialGradient>
+    <linearGradient id="iq-ring" x1="20%" y1="12%" x2="82%" y2="88%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#F6F4EF"/>
+      <stop offset="100%" stop-color="#E7E2DA"/>
+    </linearGradient>
+    <linearGradient id="iq-tail" x1="20%" y1="15%" x2="85%" y2="88%">
+      <stop offset="0%" stop-color="#2D2829"/>
+      <stop offset="45%" stop-color="#151417"/>
+      <stop offset="100%" stop-color="#0B0B0D"/>
+    </linearGradient>
+    <clipPath id="iq-sq-clip">
+      <path d="M 1020.00 512.00 L 1019.73 648.98 L 1018.94 697.05 L 1017.60 732.54 L 1015.73 761.61 L 1013.32 786.61 L 1010.37 808.69 L 1006.87 828.54 L 1002.81 846.57 L 998.19 863.10 L 992.99 878.32 L 987.21 892.39 L 980.83 905.44 L 973.83 917.55 L 966.20 928.80 L 957.91 939.25 L 948.94 948.94 L 939.25 957.91 L 928.80 966.20 L 917.55 973.83 L 905.44 980.83 L 892.39 987.21 L 878.32 992.99 L 863.10 998.19 L 846.57 1002.81 L 828.54 1006.87 L 808.69 1010.37 L 786.61 1013.32 L 761.61 1015.73 L 732.54 1017.60 L 697.05 1018.94 L 648.98 1019.73 L 512.00 1020.00 L 375.02 1019.73 L 326.95 1018.94 L 291.46 1017.60 L 262.39 1015.73 L 237.39 1013.32 L 215.31 1010.37 L 195.46 1006.87 L 177.43 1002.81 L 160.90 998.19 L 145.68 992.99 L 131.61 987.21 L 118.56 980.83 L 106.45 973.83 L 95.20 966.20 L 84.75 957.91 L 75.06 948.94 L 66.09 939.25 L 57.80 928.80 L 50.17 917.55 L 43.17 905.44 L 36.79 892.39 L 31.01 878.32 L 25.81 863.10 L 21.19 846.57 L 17.13 828.54 L 13.63 808.69 L 10.68 786.61 L 8.27 761.61 L 6.40 732.54 L 5.06 697.05 L 4.27 648.98 L 4.00 512.00 L 4.27 375.02 L 5.06 326.95 L 6.40 291.46 L 8.27 262.39 L 10.68 237.39 L 13.63 215.31 L 17.13 195.46 L 21.19 177.43 L 25.81 160.90 L 31.01 145.68 L 36.79 131.61 L 43.17 118.56 L 50.17 106.45 L 57.80 95.20 L 66.09 84.75 L 75.06 75.06 L 84.75 66.09 L 95.20 57.80 L 106.45 50.17 L 118.56 43.17 L 131.61 36.79 L 145.68 31.01 L 160.90 25.81 L 177.43 21.19 L 195.46 17.13 L 215.31 13.63 L 237.39 10.68 L 262.39 8.27 L 291.46 6.40 L 326.95 5.06 L 375.02 4.27 L 512.00 4.00 L 648.98 4.27 L 697.05 5.06 L 732.54 6.40 L 761.61 8.27 L 786.61 10.68 L 808.69 13.63 L 828.54 17.13 L 846.57 21.19 L 863.10 25.81 L 878.32 31.01 L 892.39 36.79 L 905.44 43.17 L 917.55 50.17 L 928.80 57.80 L 939.25 66.09 L 948.94 75.06 L 957.91 84.75 L 966.20 95.20 L 973.83 106.45 L 980.83 118.56 L 987.21 131.61 L 992.99 145.68 L 998.19 160.90 L 1002.81 177.43 L 1006.87 195.46 L 1010.37 215.31 L 1013.32 237.39 L 1015.73 262.39 L 1017.60 291.46 L 1018.94 326.95 L 1019.73 375.02 Z"/>
+    </clipPath>
+    <filter id="iq-sh" filterUnits="userSpaceOnUse" x="0" y="0" width="1024" height="1024">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#7A1800" flood-opacity="0.34"/>
+    </filter>
+    <filter id="iq-tail-sh" filterUnits="userSpaceOnUse" x="0" y="0" width="1024" height="1024">
+      <feDropShadow dx="0" dy="14" stdDeviation="15" flood-color="#4A0D00" flood-opacity="0.44"/>
+    </filter>
+    <linearGradient id="iq-tail-hi" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.46"/>
+      <stop offset="35%" stop-color="#FFFFFF" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.04"/>
+    </linearGradient>
+    
+  </defs>
+  
+    <g clip-path="url(#iq-sq-clip)">
+      <rect x="0" y="0" width="1024" height="1024" fill="url(#iq-bg)"/>
+      <rect x="0" y="0" width="1024" height="1024" fill="url(#iq-glow)"/>
+      <!-- Subtle radar reticle matching the master Ember Q squircle -->
+      <g fill="none" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="3">
+        <circle cx="512" cy="512" r="166"/>
+        <circle cx="512" cy="512" r="300"/>
+        <circle cx="512" cy="512" r="446"/>
+        <line x1="512" y1="0" x2="512" y2="1024"/>
+        <line x1="0" y1="512" x2="1024" y2="512"/>
+        <line x1="0" y1="0" x2="1024" y2="1024"/>
+        <line x1="1024" y1="0" x2="0" y2="1024"/>
+      </g>
+      <!-- Open ivory C-ring -->
+      <path d="M 589.65 801.78 A 300.0 300.0 0 1 1 797.32 604.71" fill="none" stroke="url(#iq-ring)" stroke-width="118" stroke-linecap="round" filter="url(#iq-sh)"/>
+      <!-- Subtle top-left specular highlight along the C-ring -->
+      <path d="M 589.65 801.78 A 300.0 300.0 0 1 1 797.32 604.71" fill="none" stroke="#FFFFFF" stroke-opacity="0.54" stroke-width="24" stroke-linecap="round" transform="translate(-8,-10)"/>
+      <!-- 45-degree obsidian capsule tail -->
+      <line x1="608" y1="618" x2="808" y2="818" stroke="url(#iq-tail)" stroke-width="115" stroke-linecap="round" filter="url(#iq-tail-sh)"/>
+      <!-- Crisp obsidian enamel specular sheen -->
+      <line x1="618" y1="598" x2="796" y2="776" stroke="url(#iq-tail-hi)" stroke-width="16" stroke-linecap="round"/>
+      <!-- Subtle crisp top inner rim -->
+      <path d="M 1020.00 512.00 L 1019.73 648.98 L 1018.94 697.05 L 1017.60 732.54 L 1015.73 761.61 L 1013.32 786.61 L 1010.37 808.69 L 1006.87 828.54 L 1002.81 846.57 L 998.19 863.10 L 992.99 878.32 L 987.21 892.39 L 980.83 905.44 L 973.83 917.55 L 966.20 928.80 L 957.91 939.25 L 948.94 948.94 L 939.25 957.91 L 928.80 966.20 L 917.55 973.83 L 905.44 980.83 L 892.39 987.21 L 878.32 992.99 L 863.10 998.19 L 846.57 1002.81 L 828.54 1006.87 L 808.69 1010.37 L 786.61 1013.32 L 761.61 1015.73 L 732.54 1017.60 L 697.05 1018.94 L 648.98 1019.73 L 512.00 1020.00 L 375.02 1019.73 L 326.95 1018.94 L 291.46 1017.60 L 262.39 1015.73 L 237.39 1013.32 L 215.31 1010.37 L 195.46 1006.87 L 177.43 1002.81 L 160.90 998.19 L 145.68 992.99 L 131.61 987.21 L 118.56 980.83 L 106.45 973.83 L 95.20 966.20 L 84.75 957.91 L 75.06 948.94 L 66.09 939.25 L 57.80 928.80 L 50.17 917.55 L 43.17 905.44 L 36.79 892.39 L 31.01 878.32 L 25.81 863.10 L 21.19 846.57 L 17.13 828.54 L 13.63 808.69 L 10.68 786.61 L 8.27 761.61 L 6.40 732.54 L 5.06 697.05 L 4.27 648.98 L 4.00 512.00 L 4.27 375.02 L 5.06 326.95 L 6.40 291.46 L 8.27 262.39 L 10.68 237.39 L 13.63 215.31 L 17.13 195.46 L 21.19 177.43 L 25.81 160.90 L 31.01 145.68 L 36.79 131.61 L 43.17 118.56 L 50.17 106.45 L 57.80 95.20 L 66.09 84.75 L 75.06 75.06 L 84.75 66.09 L 95.20 57.80 L 106.45 50.17 L 118.56 43.17 L 131.61 36.79 L 145.68 31.01 L 160.90 25.81 L 177.43 21.19 L 195.46 17.13 L 215.31 13.63 L 237.39 10.68 L 262.39 8.27 L 291.46 6.40 L 326.95 5.06 L 375.02 4.27 L 512.00 4.00 L 648.98 4.27 L 697.05 5.06 L 732.54 6.40 L 761.61 8.27 L 786.61 10.68 L 808.69 13.63 L 828.54 17.13 L 846.57 21.19 L 863.10 25.81 L 878.32 31.01 L 892.39 36.79 L 905.44 43.17 L 917.55 50.17 L 928.80 57.80 L 939.25 66.09 L 948.94 75.06 L 957.91 84.75 L 966.20 95.20 L 973.83 106.45 L 980.83 118.56 L 987.21 131.61 L 992.99 145.68 L 998.19 160.90 L 1002.81 177.43 L 1006.87 195.46 L 1010.37 215.31 L 1013.32 237.39 L 1015.73 262.39 L 1017.60 291.46 L 1018.94 326.95 L 1019.73 375.02 Z" fill="none" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="4"/>
+    </g>
+    
+</svg>
