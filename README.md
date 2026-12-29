@@ -6,9 +6,11 @@
   </picture>
 </p>
 
+<p align="center"><a href="README.md">English</a> · <a href="README.ru.md">Русский</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="README.de.md">Deutsch</a> · <a href="README.fr.md">Français</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.uk.md">Українська</a></p>
+
 # IPquay — Chrome extension + ipq CLI tool: dedicated IP for Claude Code, Codex CLI, Cursor, and Antigravity
 
-[Русская версия (README.ru.md)](./README.ru.md) · [Product & AI tools setup](https://ipquay.com/for-ai-tools) · [Chrome Web Store](https://chromewebstore.google.com/detail/ipquay/jnkhekabjllfmokkhaomaobpfngfiakn) · [Pricing](https://ipquay.com/plans)
+[Product & AI tools setup](https://ipquay.com/for-ai-tools) · [Chrome Web Store](https://chromewebstore.google.com/detail/ipquay/jnkhekabjllfmokkhaomaobpfngfiakn) · [Pricing](https://ipquay.com/plans)
 
 **IPquay** is two products on one account: a **Chrome/Chromium browser extension** and the **`ipq` CLI and desktop-app tool**. Together they are a dedicated-IP proxy for Chrome and the terminal. Route all of Chrome or only selected websites through the extension, and route individual CLI tools or desktop apps with `ipq`, without turning on a system-wide VPN. Everything else on your computer stays on your regular connection.
 
@@ -17,7 +19,7 @@ This repository holds **documentation only**. It does not contain the `ipq` sour
 IPquay is a dedicated-IP HTTPS **network proxy**. Your CLI tools and desktop editors keep their official API endpoints and OAuth sign-in. IPquay provides no model API, OAuth relay, or third-party API gateway.
 
 <p align="center">
-  <a href="https://ipquay.com"><img alt="IPquay showcase preview" src="assets/ipquay-showcase-preview.gif" width="640"></a>
+  <a href="https://ipquay.com"><img alt="IPquay showcase preview" src="assets/ipquay-showcase-preview-en.gif" width="640"></a>
 </p>
 
 ## What IPquay includes (one account)
