@@ -10,7 +10,7 @@
 
 # IPquay — расширение Chrome + CLI-инструмент ipq: выделенный IP для Claude Code, Codex CLI, Cursor и Antigravity
 
-[Настройка для ИИ-инструментов](https://ipquay.com/ru/for-ai-tools) · [Chrome Web Store](https://chromewebstore.google.com/detail/ipquay/jnkhekabjllfmokkhaomaobpfngfiakn) · [Тарифы](https://ipquay.com/ru/plans)
+[Настройка для ИИ-инструментов](https://ipquay.com/ru/for-ai-tools?utm_source=github&utm_medium=referral&utm_campaign=repository&utm_content=readme_ru_nav) · [Chrome Web Store](https://chromewebstore.google.com/detail/ipquay/jnkhekabjllfmokkhaomaobpfngfiakn) · [Тарифы](https://ipquay.com/ru/plans?utm_source=github&utm_medium=referral&utm_campaign=repository&utm_content=readme_ru_nav)
 
 **IPquay** — это два продукта на одном аккаунте: **расширение для Chrome/Chromium** и **CLI/десктоп-инструмент `ipq`**. Вместе они дают прокси с выделенным европейским IP для Chrome и терминала. Через расширение можно пустить весь Chrome или только выбранные сайты, а через `ipq` — отдельные консольные утилиты и редакторы без системного VPN на весь компьютер. Банки, карты, звонки и остальные программы остаются на обычном подключении.
 
@@ -19,7 +19,7 @@
 IPquay — это **сетевой HTTPS-прокси** с выделенным IP. Консольные утилиты и редакторы сохраняют свои официальные API и обычный вход через OAuth. IPquay не предоставляет доступ к моделям, OAuth-релей или сторонний API-шлюз.
 
 <p align="center">
-  <a href="https://ipquay.com"><img alt="Превью IPquay" src="assets/ipquay-showcase-preview.gif" width="640"></a>
+  <a href="https://ipquay.com/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=repository&amp;utm_content=readme_ru_preview"><img alt="Превью IPquay" src="assets/ipquay-showcase-preview.gif" width="640"></a>
 </p>
 
 ## Что входит в один аккаунт
@@ -118,7 +118,7 @@ ipq cli --country PL opencode-cli
 ipq cli --country PL grok-cli
 ```
 
-> **Вход через браузер:** если CLI или редактор открывает страницу авторизации в системном браузере, этот запрос идёт через браузер. Включите расширение IPquay в той же стране и проверьте выходной IP, DNS и WebRTC на [ipquay.com/ru/ip-check](https://ipquay.com/ru/ip-check).
+> **Вход через браузер:** если CLI или редактор открывает страницу авторизации в системном браузере, этот запрос идёт через браузер. Включите расширение IPquay в той же стране и проверьте выходной IP, DNS и WebRTC на [ipquay.com/ru/ip-check](https://ipquay.com/ru/ip-check?utm_source=github&utm_medium=referral&utm_campaign=repository&utm_content=readme_ru_body).
 
 ## Зачем нужен постоянный выделенный IP
 
@@ -149,10 +149,10 @@ ipq cli --country PL grok-cli
 
 ## Официальные руководства и ссылки
 
-- Страница для ИИ-инструментов: https://ipquay.com/ru/for-ai-tools
-- Главная (RU): https://ipquay.com/ru/
+- Страница для ИИ-инструментов: [https://ipquay.com/ru/for-ai-tools](https://ipquay.com/ru/for-ai-tools?utm_source=github&utm_medium=referral&utm_campaign=repository&utm_content=readme_ru_guide)
+- Главная (RU): [https://ipquay.com/ru/](https://ipquay.com/ru/?utm_source=github&utm_medium=referral&utm_campaign=repository&utm_content=readme_ru_guide)
 - Расширение Chrome: https://chromewebstore.google.com/detail/ipquay/jnkhekabjllfmokkhaomaobpfngfiakn
-- Проверка IP, DNS и WebRTC: https://ipquay.com/ru/ip-check
+- Проверка IP, DNS и WebRTC: [https://ipquay.com/ru/ip-check](https://ipquay.com/ru/ip-check?utm_source=github&utm_medium=referral&utm_campaign=repository&utm_content=readme_ru_guide)
 - Поддержка: support@ipquay.com
 
 ## Отказ от аффилиации

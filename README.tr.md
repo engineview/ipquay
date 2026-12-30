@@ -10,7 +10,7 @@
 
 # IPquay — Chrome uzantısı + ipq CLI aracı: Claude Code, Codex CLI, Cursor ve Antigravity için özel IP
 
-[Ürün ve yapay zekâ araçları kurulumu](https://ipquay.com/tr/for-ai-tools) · [Chrome Web Store](https://chromewebstore.google.com/detail/ipquay/jnkhekabjllfmokkhaomaobpfngfiakn) · [Fiyatlandırma](https://ipquay.com/tr/plans)
+[Ürün ve yapay zekâ araçları kurulumu](https://ipquay.com/tr/for-ai-tools?utm_source=github&utm_medium=referral&utm_campaign=repository&utm_content=readme_tr_nav) · [Chrome Web Store](https://chromewebstore.google.com/detail/ipquay/jnkhekabjllfmokkhaomaobpfngfiakn) · [Fiyatlandırma](https://ipquay.com/tr/plans?utm_source=github&utm_medium=referral&utm_campaign=repository&utm_content=readme_tr_nav)
 
 **IPquay**, tek bir hesapta iki üründür: bir **Chrome/Chromium tarayıcı uzantısı** ve **CLI ile masaüstü uygulamaları için `ipq` aracı**. Birlikte Chrome ve terminal için özel IP’li bir proxy oluştururlar. Uzantıyla tüm Chrome’u veya yalnızca seçili siteleri proxy üzerinden yönlendirin, `ipq` ile tek tek CLI araçlarını veya masaüstü uygulamalarını yönlendirin; sistem genelinde VPN açmanıza gerek kalmaz. Bilgisayarınızdaki diğer her şey normal bağlantınızda kalır.
 
@@ -19,7 +19,7 @@ Bu depo **yalnızca dokümantasyon** içerir. `ipq` kaynak kodunu içermez.
 IPquay, özel IP’li bir HTTPS **ağ proxy’sidir**. CLI araçlarınız ve masaüstü düzenleyicileriniz resmi API uç noktalarını ve OAuth ile girişi korur. IPquay model API’si, OAuth aktarıcısı veya üçüncü taraf API ağ geçidi sağlamaz.
 
 <p align="center">
-  <a href="https://ipquay.com/tr/"><img alt="IPquay önizlemesi" src="assets/ipquay-showcase-preview-en.gif" width="640"></a>
+  <a href="https://ipquay.com/tr/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=repository&amp;utm_content=readme_tr_preview"><img alt="IPquay önizlemesi" src="assets/ipquay-showcase-preview-en.gif" width="640"></a>
 </p>
 
 ## IPquay neleri içerir (tek hesap)
@@ -118,7 +118,7 @@ ipq cli --country PL opencode-cli
 ipq cli --country PL grok-cli
 ```
 
-> **Tarayıcıdan giriş:** Bir CLI aracı veya düzenleyici sistem tarayıcısında bir OAuth giriş sayfası açtığında, bu isteği tarayıcı işler. IPquay Chrome uzantısını aynı ülkede (`PL`, `DE` veya `FR`) etkinleştirin ve çıkış IP’nizi, DNS ve WebRTC durumunuzu [ipquay.com/tr/ip-check](https://ipquay.com/tr/ip-check) adresinde kontrol edin.
+> **Tarayıcıdan giriş:** Bir CLI aracı veya düzenleyici sistem tarayıcısında bir OAuth giriş sayfası açtığında, bu isteği tarayıcı işler. IPquay Chrome uzantısını aynı ülkede (`PL`, `DE` veya `FR`) etkinleştirin ve çıkış IP’nizi, DNS ve WebRTC durumunuzu [ipquay.com/tr/ip-check](https://ipquay.com/tr/ip-check?utm_source=github&utm_medium=referral&utm_campaign=repository&utm_content=readme_tr_body) adresinde kontrol edin.
 
 ## Tutarlı bir özel IP neden yardımcı olur
 
@@ -149,14 +149,14 @@ ipq cli --country PL grok-cli
 
 ## Resmi kılavuzlar ve bağlantılar
 
-- Yapay zekâ araçları için tam kurulum ve karşılaştırma (`ipq` vs `HTTPS_PROXY` vs VPN vs `proxychains` vs Proxifier): https://ipquay.com/tr/for-ai-tools
-- Claude Code proxy kurulumu: https://ipquay.com/articles/claude-code-proxy-setup/
-- Codex CLI proxy kurulumu: https://ipquay.com/articles/codex-cli-proxy-setup/
-- Cursor proxy kurulumu: https://ipquay.com/articles/cursor-proxy-setup/
-- CLI araçları için proxy: https://ipquay.com/tr/articles/proxy-for-cli-tools/
-- Seçili siteler için Chrome proxy kılavuzu: https://ipquay.com/tr/articles/chrome-proxy-selected-sites/
+- Yapay zekâ araçları için tam kurulum ve karşılaştırma (`ipq` vs `HTTPS_PROXY` vs VPN vs `proxychains` vs Proxifier): [https://ipquay.com/tr/for-ai-tools](https://ipquay.com/tr/for-ai-tools?utm_source=github&utm_medium=referral&utm_campaign=repository&utm_content=readme_tr_guide)
+- Claude Code proxy kurulumu: [https://ipquay.com/articles/claude-code-proxy-setup/](https://ipquay.com/articles/claude-code-proxy-setup/?utm_source=github&utm_medium=referral&utm_campaign=repository&utm_content=readme_tr_guide)
+- Codex CLI proxy kurulumu: [https://ipquay.com/articles/codex-cli-proxy-setup/](https://ipquay.com/articles/codex-cli-proxy-setup/?utm_source=github&utm_medium=referral&utm_campaign=repository&utm_content=readme_tr_guide)
+- Cursor proxy kurulumu: [https://ipquay.com/articles/cursor-proxy-setup/](https://ipquay.com/articles/cursor-proxy-setup/?utm_source=github&utm_medium=referral&utm_campaign=repository&utm_content=readme_tr_guide)
+- CLI araçları için proxy: [https://ipquay.com/tr/articles/proxy-for-cli-tools/](https://ipquay.com/tr/articles/proxy-for-cli-tools/?utm_source=github&utm_medium=referral&utm_campaign=repository&utm_content=readme_tr_guide)
+- Seçili siteler için Chrome proxy kılavuzu: [https://ipquay.com/tr/articles/chrome-proxy-selected-sites/](https://ipquay.com/tr/articles/chrome-proxy-selected-sites/?utm_source=github&utm_medium=referral&utm_campaign=repository&utm_content=readme_tr_guide)
 - Chrome uzantısı: https://chromewebstore.google.com/detail/ipquay/jnkhekabjllfmokkhaomaobpfngfiakn
-- Ücretsiz IP, DNS ve WebRTC sızıntı testleri: https://ipquay.com/tr/ip-check
+- Ücretsiz IP, DNS ve WebRTC sızıntı testleri: [https://ipquay.com/tr/ip-check](https://ipquay.com/tr/ip-check?utm_source=github&utm_medium=referral&utm_campaign=repository&utm_content=readme_tr_guide)
 - Asistanlar için ürün referansı: https://ipquay.com/llms.txt
 - Destek: support@ipquay.com
 

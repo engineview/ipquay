@@ -10,7 +10,7 @@
 
 # IPquay — extension Chrome + outil CLI ipq : IP dédiée pour Claude Code, Codex CLI, Cursor et Antigravity
 
-[Produit et configuration pour les outils d’IA](https://ipquay.com/fr/for-ai-tools) · [Chrome Web Store](https://chromewebstore.google.com/detail/ipquay/jnkhekabjllfmokkhaomaobpfngfiakn) · [Tarifs](https://ipquay.com/fr/plans)
+[Produit et configuration pour les outils d’IA](https://ipquay.com/fr/for-ai-tools?utm_source=github&utm_medium=referral&utm_campaign=repository&utm_content=readme_fr_nav) · [Chrome Web Store](https://chromewebstore.google.com/detail/ipquay/jnkhekabjllfmokkhaomaobpfngfiakn) · [Tarifs](https://ipquay.com/fr/plans?utm_source=github&utm_medium=referral&utm_campaign=repository&utm_content=readme_fr_nav)
 
 **IPquay**, ce sont deux produits sur un seul compte : une **extension de navigateur pour Chrome/Chromium** et l’**outil `ipq` pour la CLI et les applications de bureau**. Ensemble, ils forment un proxy à IP dédiée pour Chrome et le terminal. Faites passer tout Chrome ou seulement certains sites par l’extension, et acheminez des outils CLI ou des applications de bureau précis avec `ipq`, sans activer de VPN pour tout le système. Tout le reste sur votre ordinateur conserve votre connexion habituelle.
 
@@ -19,7 +19,7 @@ Ce dépôt contient **uniquement de la documentation**. Il ne contient pas le co
 IPquay est un **proxy réseau** HTTPS à IP dédiée. Vos outils CLI et éditeurs de bureau conservent leurs points de terminaison d’API officiels et la connexion OAuth. IPquay ne fournit aucune API de modèle, aucun relais OAuth ni aucune passerelle d’API tierce.
 
 <p align="center">
-  <a href="https://ipquay.com/fr/"><img alt="Aperçu d’IPquay" src="assets/ipquay-showcase-preview-en.gif" width="640"></a>
+  <a href="https://ipquay.com/fr/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=repository&amp;utm_content=readme_fr_preview"><img alt="Aperçu d’IPquay" src="assets/ipquay-showcase-preview-en.gif" width="640"></a>
 </p>
 
 ## Ce que comprend IPquay (un seul compte)
@@ -118,7 +118,7 @@ ipq cli --country PL opencode-cli
 ipq cli --country PL grok-cli
 ```
 
-> **Connexion via le navigateur :** Lorsqu’un outil CLI ou un éditeur ouvre une page de connexion OAuth dans le navigateur du système, c’est le navigateur qui traite cette requête. Activez l’extension Chrome IPquay dans le même pays (`PL`, `DE` ou `FR`) et vérifiez l’état de votre IP de sortie, du DNS et de WebRTC sur [ipquay.com/fr/ip-check](https://ipquay.com/fr/ip-check).
+> **Connexion via le navigateur :** Lorsqu’un outil CLI ou un éditeur ouvre une page de connexion OAuth dans le navigateur du système, c’est le navigateur qui traite cette requête. Activez l’extension Chrome IPquay dans le même pays (`PL`, `DE` ou `FR`) et vérifiez l’état de votre IP de sortie, du DNS et de WebRTC sur [ipquay.com/fr/ip-check](https://ipquay.com/fr/ip-check?utm_source=github&utm_medium=referral&utm_campaign=repository&utm_content=readme_fr_body).
 
 ## Pourquoi une IP dédiée et stable est utile
 
@@ -149,14 +149,14 @@ Les guides rapides du répertoire `docs/` sont en anglais.
 
 ## Guides officiels et liens
 
-- Configuration complète pour les outils d’IA et comparaison (`ipq` vs `HTTPS_PROXY` vs VPN vs `proxychains` vs Proxifier) : https://ipquay.com/fr/for-ai-tools
-- Configuration du proxy pour Claude Code : https://ipquay.com/articles/claude-code-proxy-setup/
-- Configuration du proxy pour Codex CLI : https://ipquay.com/articles/codex-cli-proxy-setup/
-- Configuration du proxy pour Cursor : https://ipquay.com/articles/cursor-proxy-setup/
-- Proxy pour les outils CLI : https://ipquay.com/fr/articles/proxy-for-cli-tools/
-- Guide du proxy Chrome pour les sites sélectionnés : https://ipquay.com/fr/articles/chrome-proxy-selected-sites/
+- Configuration complète pour les outils d’IA et comparaison (`ipq` vs `HTTPS_PROXY` vs VPN vs `proxychains` vs Proxifier) : [https://ipquay.com/fr/for-ai-tools](https://ipquay.com/fr/for-ai-tools?utm_source=github&utm_medium=referral&utm_campaign=repository&utm_content=readme_fr_guide)
+- Configuration du proxy pour Claude Code : [https://ipquay.com/articles/claude-code-proxy-setup/](https://ipquay.com/articles/claude-code-proxy-setup/?utm_source=github&utm_medium=referral&utm_campaign=repository&utm_content=readme_fr_guide)
+- Configuration du proxy pour Codex CLI : [https://ipquay.com/articles/codex-cli-proxy-setup/](https://ipquay.com/articles/codex-cli-proxy-setup/?utm_source=github&utm_medium=referral&utm_campaign=repository&utm_content=readme_fr_guide)
+- Configuration du proxy pour Cursor : [https://ipquay.com/articles/cursor-proxy-setup/](https://ipquay.com/articles/cursor-proxy-setup/?utm_source=github&utm_medium=referral&utm_campaign=repository&utm_content=readme_fr_guide)
+- Proxy pour les outils CLI : [https://ipquay.com/fr/articles/proxy-for-cli-tools/](https://ipquay.com/fr/articles/proxy-for-cli-tools/?utm_source=github&utm_medium=referral&utm_campaign=repository&utm_content=readme_fr_guide)
+- Guide du proxy Chrome pour les sites sélectionnés : [https://ipquay.com/fr/articles/chrome-proxy-selected-sites/](https://ipquay.com/fr/articles/chrome-proxy-selected-sites/?utm_source=github&utm_medium=referral&utm_campaign=repository&utm_content=readme_fr_guide)
 - Extension Chrome : https://chromewebstore.google.com/detail/ipquay/jnkhekabjllfmokkhaomaobpfngfiakn
-- Tests gratuits de fuites d’IP, DNS et WebRTC : https://ipquay.com/fr/ip-check
+- Tests gratuits de fuites d’IP, DNS et WebRTC : [https://ipquay.com/fr/ip-check](https://ipquay.com/fr/ip-check?utm_source=github&utm_medium=referral&utm_campaign=repository&utm_content=readme_fr_guide)
 - Référence produit pour les assistants : https://ipquay.com/llms.txt
 - Assistance : support@ipquay.com
 

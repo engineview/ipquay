@@ -10,7 +10,7 @@
 
 # IPquay — Chrome 확장 프로그램 + ipq CLI 도구: Claude Code, Codex CLI, Cursor, Antigravity를 위한 전용 IP
 
-[제품 및 AI 도구 설정](https://ipquay.com/ko/for-ai-tools) · [Chrome 웹 스토어](https://chromewebstore.google.com/detail/ipquay/jnkhekabjllfmokkhaomaobpfngfiakn) · [요금제](https://ipquay.com/ko/plans)
+[제품 및 AI 도구 설정](https://ipquay.com/ko/for-ai-tools?utm_source=github&utm_medium=referral&utm_campaign=repository&utm_content=readme_ko_nav) · [Chrome 웹 스토어](https://chromewebstore.google.com/detail/ipquay/jnkhekabjllfmokkhaomaobpfngfiakn) · [요금제](https://ipquay.com/ko/plans?utm_source=github&utm_medium=referral&utm_campaign=repository&utm_content=readme_ko_nav)
 
 **IPquay**는 하나의 계정으로 사용하는 두 가지 제품입니다. **Chrome/Chromium 브라우저 확장 프로그램**과 **CLI 및 데스크톱 앱용 `ipq` 도구**입니다. 두 제품은 함께 Chrome과 터미널을 위한 전용 IP 프록시가 됩니다. 확장 프로그램으로는 Chrome 전체 또는 선택한 사이트만 프록시로 연결하고, `ipq`로는 개별 CLI 도구나 데스크톱 앱을 라우팅할 수 있으며, 시스템 전체에 VPN을 켤 필요가 없습니다. 컴퓨터의 나머지 트래픽은 평소 연결을 그대로 사용합니다.
 
@@ -19,7 +19,7 @@
 IPquay는 전용 IP를 제공하는 HTTPS **네트워크 프록시**입니다. CLI 도구와 데스크톱 편집기는 공식 API 엔드포인트와 OAuth 로그인을 그대로 사용합니다. IPquay는 모델 API, OAuth 릴레이 또는 서드파티 API 게이트웨이를 제공하지 않습니다.
 
 <p align="center">
-  <a href="https://ipquay.com/ko/"><img alt="IPquay 미리보기" src="assets/ipquay-showcase-preview-en.gif" width="640"></a>
+  <a href="https://ipquay.com/ko/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=repository&amp;utm_content=readme_ko_preview"><img alt="IPquay 미리보기" src="assets/ipquay-showcase-preview-en.gif" width="640"></a>
 </p>
 
 ## IPquay 구성(계정 하나)
@@ -118,7 +118,7 @@ ipq cli --country PL opencode-cli
 ipq cli --country PL grok-cli
 ```
 
-> **브라우저 로그인:** CLI 도구나 편집기가 시스템 브라우저에서 OAuth 로그인 페이지를 열면 해당 요청은 브라우저가 처리합니다. IPquay Chrome 확장 프로그램에서 같은 국가(`PL`, `DE` 또는 `FR`)를 켜고 [ipquay.com/ko/ip-check](https://ipquay.com/ko/ip-check)에서 출구 IP, DNS, WebRTC 상태를 확인하세요.
+> **브라우저 로그인:** CLI 도구나 편집기가 시스템 브라우저에서 OAuth 로그인 페이지를 열면 해당 요청은 브라우저가 처리합니다. IPquay Chrome 확장 프로그램에서 같은 국가(`PL`, `DE` 또는 `FR`)를 켜고 [ipquay.com/ko/ip-check](https://ipquay.com/ko/ip-check?utm_source=github&utm_medium=referral&utm_campaign=repository&utm_content=readme_ko_body)에서 출구 IP, DNS, WebRTC 상태를 확인하세요.
 
 ## 일관된 전용 IP가 도움이 되는 이유
 
@@ -149,14 +149,14 @@ ipq cli --country PL grok-cli
 
 ## 공식 가이드 및 링크
 
-- AI 도구 전체 설정 및 비교(`ipq` vs `HTTPS_PROXY` vs VPN vs `proxychains` vs Proxifier): https://ipquay.com/ko/for-ai-tools
-- Claude Code 프록시 설정: https://ipquay.com/articles/claude-code-proxy-setup/
-- Codex CLI 프록시 설정: https://ipquay.com/articles/codex-cli-proxy-setup/
-- Cursor 프록시 설정: https://ipquay.com/articles/cursor-proxy-setup/
-- CLI 도구용 프록시: https://ipquay.com/ko/articles/proxy-for-cli-tools/
-- Chrome 선택한 사이트 프록시 가이드: https://ipquay.com/ko/articles/chrome-proxy-selected-sites/
+- AI 도구 전체 설정 및 비교(`ipq` vs `HTTPS_PROXY` vs VPN vs `proxychains` vs Proxifier): [https://ipquay.com/ko/for-ai-tools](https://ipquay.com/ko/for-ai-tools?utm_source=github&utm_medium=referral&utm_campaign=repository&utm_content=readme_ko_guide)
+- Claude Code 프록시 설정: [https://ipquay.com/articles/claude-code-proxy-setup/](https://ipquay.com/articles/claude-code-proxy-setup/?utm_source=github&utm_medium=referral&utm_campaign=repository&utm_content=readme_ko_guide)
+- Codex CLI 프록시 설정: [https://ipquay.com/articles/codex-cli-proxy-setup/](https://ipquay.com/articles/codex-cli-proxy-setup/?utm_source=github&utm_medium=referral&utm_campaign=repository&utm_content=readme_ko_guide)
+- Cursor 프록시 설정: [https://ipquay.com/articles/cursor-proxy-setup/](https://ipquay.com/articles/cursor-proxy-setup/?utm_source=github&utm_medium=referral&utm_campaign=repository&utm_content=readme_ko_guide)
+- CLI 도구용 프록시: [https://ipquay.com/ko/articles/proxy-for-cli-tools/](https://ipquay.com/ko/articles/proxy-for-cli-tools/?utm_source=github&utm_medium=referral&utm_campaign=repository&utm_content=readme_ko_guide)
+- Chrome 선택한 사이트 프록시 가이드: [https://ipquay.com/ko/articles/chrome-proxy-selected-sites/](https://ipquay.com/ko/articles/chrome-proxy-selected-sites/?utm_source=github&utm_medium=referral&utm_campaign=repository&utm_content=readme_ko_guide)
 - Chrome 확장 프로그램: https://chromewebstore.google.com/detail/ipquay/jnkhekabjllfmokkhaomaobpfngfiakn
-- 무료 IP, DNS, WebRTC 유출 테스트: https://ipquay.com/ko/ip-check
+- 무료 IP, DNS, WebRTC 유출 테스트: [https://ipquay.com/ko/ip-check](https://ipquay.com/ko/ip-check?utm_source=github&utm_medium=referral&utm_campaign=repository&utm_content=readme_ko_guide)
 - 어시스턴트용 제품 참고 자료: https://ipquay.com/llms.txt
 - 지원: support@ipquay.com
 

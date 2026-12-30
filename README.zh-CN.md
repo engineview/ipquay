@@ -10,7 +10,7 @@
 
 # IPquay — Chrome 扩展程序 + ipq CLI 工具：为 Claude Code、Codex CLI、Cursor 和 Antigravity 提供专属 IP
 
-[产品与 AI 工具设置](https://ipquay.com/zh-cn/for-ai-tools) · [Chrome Web Store](https://chromewebstore.google.com/detail/ipquay/jnkhekabjllfmokkhaomaobpfngfiakn) · [方案与定价](https://ipquay.com/zh-cn/plans)
+[产品与 AI 工具设置](https://ipquay.com/zh-cn/for-ai-tools?utm_source=github&utm_medium=referral&utm_campaign=repository&utm_content=readme_zh_cn_nav) · [Chrome Web Store](https://chromewebstore.google.com/detail/ipquay/jnkhekabjllfmokkhaomaobpfngfiakn) · [方案与定价](https://ipquay.com/zh-cn/plans?utm_source=github&utm_medium=referral&utm_campaign=repository&utm_content=readme_zh_cn_nav)
 
 **IPquay** 是同一账号下的两个产品：**Chrome/Chromium 浏览器扩展程序**和 **`ipq` CLI 与桌面应用工具**。两者共同构成面向 Chrome 与终端的专属 IP 代理。通过扩展程序可以让整个 Chrome 或仅选定网站走代理，通过 `ipq` 可以为单个 CLI 工具或桌面应用设置路由，无需开启系统级 VPN。电脑上的其他程序仍使用平时的网络连接。
 
@@ -19,7 +19,7 @@
 IPquay 是带专属 IP 的 HTTPS **网络代理**。你的 CLI 工具和桌面编辑器仍使用官方 API 地址和 OAuth 登录。IPquay 不提供模型 API、OAuth 中继或第三方 API 网关。
 
 <p align="center">
-  <a href="https://ipquay.com/zh-cn/"><img alt="IPquay 展示预览" src="assets/ipquay-showcase-preview-en.gif" width="640"></a>
+  <a href="https://ipquay.com/zh-cn/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=repository&amp;utm_content=readme_zh_cn_preview"><img alt="IPquay 展示预览" src="assets/ipquay-showcase-preview-en.gif" width="640"></a>
 </p>
 
 ## IPquay 包含什么（一个账号）
@@ -118,7 +118,7 @@ ipq cli --country PL opencode-cli
 ipq cli --country PL grok-cli
 ```
 
-> **通过浏览器登录：** 当 CLI 工具或编辑器在系统浏览器中打开 OAuth 登录页面时，该请求由浏览器处理。请在 IPquay Chrome 扩展程序中启用相同的国家（`PL`、`DE` 或 `FR`），并在 [ipquay.com/zh-cn/ip-check](https://ipquay.com/zh-cn/ip-check) 检查出口 IP、DNS 和 WebRTC 状态。
+> **通过浏览器登录：** 当 CLI 工具或编辑器在系统浏览器中打开 OAuth 登录页面时，该请求由浏览器处理。请在 IPquay Chrome 扩展程序中启用相同的国家（`PL`、`DE` 或 `FR`），并在 [ipquay.com/zh-cn/ip-check](https://ipquay.com/zh-cn/ip-check?utm_source=github&utm_medium=referral&utm_campaign=repository&utm_content=readme_zh_cn_body) 检查出口 IP、DNS 和 WebRTC 状态。
 
 ## 为什么稳定一致的专属 IP 有帮助
 
@@ -149,14 +149,14 @@ ipq cli --country PL grok-cli
 
 ## 官方指南和链接
 
-- 完整的 AI 工具设置与对比（`ipq` vs `HTTPS_PROXY` vs VPN vs `proxychains` vs Proxifier）：https://ipquay.com/zh-cn/for-ai-tools
-- Claude Code 代理设置：https://ipquay.com/articles/claude-code-proxy-setup/
-- Codex CLI 代理设置：https://ipquay.com/articles/codex-cli-proxy-setup/
-- Cursor 代理设置：https://ipquay.com/articles/cursor-proxy-setup/
-- CLI 工具代理：https://ipquay.com/zh-cn/articles/proxy-for-cli-tools/
-- Chrome 选定网站代理指南：https://ipquay.com/zh-cn/articles/chrome-proxy-selected-sites/
+- 完整的 AI 工具设置与对比（`ipq` vs `HTTPS_PROXY` vs VPN vs `proxychains` vs Proxifier）：[https://ipquay.com/zh-cn/for-ai-tools](https://ipquay.com/zh-cn/for-ai-tools?utm_source=github&utm_medium=referral&utm_campaign=repository&utm_content=readme_zh_cn_guide)
+- Claude Code 代理设置：[https://ipquay.com/articles/claude-code-proxy-setup/](https://ipquay.com/articles/claude-code-proxy-setup/?utm_source=github&utm_medium=referral&utm_campaign=repository&utm_content=readme_zh_cn_guide)
+- Codex CLI 代理设置：[https://ipquay.com/articles/codex-cli-proxy-setup/](https://ipquay.com/articles/codex-cli-proxy-setup/?utm_source=github&utm_medium=referral&utm_campaign=repository&utm_content=readme_zh_cn_guide)
+- Cursor 代理设置：[https://ipquay.com/articles/cursor-proxy-setup/](https://ipquay.com/articles/cursor-proxy-setup/?utm_source=github&utm_medium=referral&utm_campaign=repository&utm_content=readme_zh_cn_guide)
+- CLI 工具代理：[https://ipquay.com/zh-cn/articles/proxy-for-cli-tools/](https://ipquay.com/zh-cn/articles/proxy-for-cli-tools/?utm_source=github&utm_medium=referral&utm_campaign=repository&utm_content=readme_zh_cn_guide)
+- Chrome 选定网站代理指南：[https://ipquay.com/zh-cn/articles/chrome-proxy-selected-sites/](https://ipquay.com/zh-cn/articles/chrome-proxy-selected-sites/?utm_source=github&utm_medium=referral&utm_campaign=repository&utm_content=readme_zh_cn_guide)
 - Chrome 扩展程序：https://chromewebstore.google.com/detail/ipquay/jnkhekabjllfmokkhaomaobpfngfiakn
-- 免费的 IP、DNS 和 WebRTC 泄漏检测：https://ipquay.com/zh-cn/ip-check
+- 免费的 IP、DNS 和 WebRTC 泄漏检测：[https://ipquay.com/zh-cn/ip-check](https://ipquay.com/zh-cn/ip-check?utm_source=github&utm_medium=referral&utm_campaign=repository&utm_content=readme_zh_cn_guide)
 - 面向 AI 助手的产品说明：https://ipquay.com/llms.txt
 - 支持：support@ipquay.com
 

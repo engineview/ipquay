@@ -10,7 +10,7 @@
 
 # IPquay — Chrome 拡張機能 + ipq CLI ツール：Claude Code、Codex CLI、Cursor、Antigravity 向け専用IP
 
-[製品と AI ツールの設定](https://ipquay.com/ja/for-ai-tools) · [Chrome ウェブストア](https://chromewebstore.google.com/detail/ipquay/jnkhekabjllfmokkhaomaobpfngfiakn) · [料金](https://ipquay.com/ja/plans)
+[製品と AI ツールの設定](https://ipquay.com/ja/for-ai-tools?utm_source=github&utm_medium=referral&utm_campaign=repository&utm_content=readme_ja_nav) · [Chrome ウェブストア](https://chromewebstore.google.com/detail/ipquay/jnkhekabjllfmokkhaomaobpfngfiakn) · [料金](https://ipquay.com/ja/plans?utm_source=github&utm_medium=referral&utm_campaign=repository&utm_content=readme_ja_nav)
 
 **IPquay** は、1 つのアカウントで使える 2 つの製品です。**Chrome/Chromium ブラウザ拡張機能**と、**CLI およびデスクトップアプリ向けの `ipq` ツール**です。これらを合わせて、Chrome とターミナルのための専用IPプロキシになります。拡張機能では Chrome 全体または指定したサイトだけをプロキシ経由にし、`ipq` では個々の CLI ツールやデスクトップアプリをルーティングできます。システム全体の VPN を有効にする必要はありません。コンピューター上のそれ以外の通信は通常の接続のままです。
 
@@ -19,7 +19,7 @@
 IPquay は専用IPを備えた HTTPS **ネットワークプロキシ**です。CLI ツールやデスクトップエディタは、公式の API エンドポイントと OAuth サインインをそのまま使用します。IPquay はモデル API、OAuth リレー、サードパーティの API ゲートウェイを提供しません。
 
 <p align="center">
-  <a href="https://ipquay.com/ja/"><img alt="IPquay のプレビュー" src="assets/ipquay-showcase-preview-en.gif" width="640"></a>
+  <a href="https://ipquay.com/ja/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=repository&amp;utm_content=readme_ja_preview"><img alt="IPquay のプレビュー" src="assets/ipquay-showcase-preview-en.gif" width="640"></a>
 </p>
 
 ## IPquay に含まれるもの（1 アカウント）
@@ -118,7 +118,7 @@ ipq cli --country PL opencode-cli
 ipq cli --country PL grok-cli
 ```
 
-> **ブラウザでのサインイン：** CLI ツールやエディタがシステムのブラウザで OAuth ログインページを開く場合、そのリクエストはブラウザが処理します。IPquay の Chrome 拡張機能で同じ国（`PL`、`DE`、`FR`）を有効にし、[ipquay.com/ja/ip-check](https://ipquay.com/ja/ip-check) で出口 IP、DNS、WebRTC の状態を確認してください。
+> **ブラウザでのサインイン：** CLI ツールやエディタがシステムのブラウザで OAuth ログインページを開く場合、そのリクエストはブラウザが処理します。IPquay の Chrome 拡張機能で同じ国（`PL`、`DE`、`FR`）を有効にし、[ipquay.com/ja/ip-check](https://ipquay.com/ja/ip-check?utm_source=github&utm_medium=referral&utm_campaign=repository&utm_content=readme_ja_body) で出口 IP、DNS、WebRTC の状態を確認してください。
 
 ## 一貫した専用IPが役立つ理由
 
@@ -149,14 +149,14 @@ ipq cli --country PL grok-cli
 
 ## 公式ガイドとリンク
 
-- AI ツールの完全な設定と比較（`ipq` vs `HTTPS_PROXY` vs VPN vs `proxychains` vs Proxifier）：https://ipquay.com/ja/for-ai-tools
-- Claude Code のプロキシ設定：https://ipquay.com/articles/claude-code-proxy-setup/
-- Codex CLI のプロキシ設定：https://ipquay.com/articles/codex-cli-proxy-setup/
-- Cursor のプロキシ設定：https://ipquay.com/articles/cursor-proxy-setup/
-- CLI ツール向けプロキシ：https://ipquay.com/ja/articles/proxy-for-cli-tools/
-- Chrome の指定サイト向けプロキシガイド：https://ipquay.com/ja/articles/chrome-proxy-selected-sites/
+- AI ツールの完全な設定と比較（`ipq` vs `HTTPS_PROXY` vs VPN vs `proxychains` vs Proxifier）：[https://ipquay.com/ja/for-ai-tools](https://ipquay.com/ja/for-ai-tools?utm_source=github&utm_medium=referral&utm_campaign=repository&utm_content=readme_ja_guide)
+- Claude Code のプロキシ設定：[https://ipquay.com/articles/claude-code-proxy-setup/](https://ipquay.com/articles/claude-code-proxy-setup/?utm_source=github&utm_medium=referral&utm_campaign=repository&utm_content=readme_ja_guide)
+- Codex CLI のプロキシ設定：[https://ipquay.com/articles/codex-cli-proxy-setup/](https://ipquay.com/articles/codex-cli-proxy-setup/?utm_source=github&utm_medium=referral&utm_campaign=repository&utm_content=readme_ja_guide)
+- Cursor のプロキシ設定：[https://ipquay.com/articles/cursor-proxy-setup/](https://ipquay.com/articles/cursor-proxy-setup/?utm_source=github&utm_medium=referral&utm_campaign=repository&utm_content=readme_ja_guide)
+- CLI ツール向けプロキシ：[https://ipquay.com/ja/articles/proxy-for-cli-tools/](https://ipquay.com/ja/articles/proxy-for-cli-tools/?utm_source=github&utm_medium=referral&utm_campaign=repository&utm_content=readme_ja_guide)
+- Chrome の指定サイト向けプロキシガイド：[https://ipquay.com/ja/articles/chrome-proxy-selected-sites/](https://ipquay.com/ja/articles/chrome-proxy-selected-sites/?utm_source=github&utm_medium=referral&utm_campaign=repository&utm_content=readme_ja_guide)
 - Chrome 拡張機能：https://chromewebstore.google.com/detail/ipquay/jnkhekabjllfmokkhaomaobpfngfiakn
-- 無料の IP・DNS・WebRTC リークテスト：https://ipquay.com/ja/ip-check
+- 無料の IP・DNS・WebRTC リークテスト：[https://ipquay.com/ja/ip-check](https://ipquay.com/ja/ip-check?utm_source=github&utm_medium=referral&utm_campaign=repository&utm_content=readme_ja_guide)
 - アシスタント向け製品リファレンス：https://ipquay.com/llms.txt
 - サポート：support@ipquay.com
 
