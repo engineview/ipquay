@@ -4,9 +4,9 @@ Route only Claude Code through your IPquay dedicated IP. Other apps stay on the 
 
 Official pages:
 
-- [AI tools setup](https://ipquay.com/for-ai-tools)
-- [Claude Code proxy setup with HTTPS_PROXY or ipq](https://ipquay.com/articles/claude-code-proxy-setup/)
-- [Proxy for CLI tools](https://ipquay.com/articles/proxy-for-cli-tools/)
+- [AI tools setup](https://ipquay.com/for-ai-tools?utm_source=github&utm_medium=referral&utm_campaign=repository&utm_content=claude_code_body)
+- [Claude Code proxy setup with HTTPS_PROXY or ipq](https://ipquay.com/articles/claude-code-proxy-setup/?utm_source=github&utm_medium=referral&utm_campaign=repository&utm_content=claude_code_body)
+- [Proxy for CLI tools](https://ipquay.com/articles/proxy-for-cli-tools/?utm_source=github&utm_medium=referral&utm_campaign=repository&utm_content=claude_code_body)
 
 ## Launch
 
@@ -56,7 +56,7 @@ Ask Claude to reply `OK` without reading files. A reply confirms that a model re
 
 ## Browser sign-in
 
-If Claude Code opens a sign-in page in the system browser, that request follows the browser route. Set the [IPquay Chrome extension](https://chromewebstore.google.com/detail/ipquay/jnkhekabjllfmokkhaomaobpfngfiakn) to the same country and check [IP Check](https://ipquay.com/ip-check).
+If Claude Code opens a sign-in page in the system browser, that request follows the browser route. Set the [IPquay Chrome extension](https://chromewebstore.google.com/detail/ipquay/jnkhekabjllfmokkhaomaobpfngfiakn) to the same country and check [IP Check](https://ipquay.com/ip-check?utm_source=github&utm_medium=referral&utm_campaign=repository&utm_content=claude_code_nav).
 
 If `CLAUDE_CONFIG_DIR` is unset, the official Claude Code guide notes that `ipq` can use a separate local profile directory. Sign in through Claude Code’s normal flow for that profile.
 

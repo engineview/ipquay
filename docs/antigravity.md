@@ -4,8 +4,8 @@ Route Antigravity CLI or the Antigravity desktop app through your IPquay dedicat
 
 Official pages:
 
-- [AI tools setup](https://ipquay.com/for-ai-tools) (published launch commands for `antigravity-cli` and `antigravity-desktop`)
-- [Proxy for CLI tools](https://ipquay.com/articles/proxy-for-cli-tools/)
+- [AI tools setup](https://ipquay.com/for-ai-tools?utm_source=github&utm_medium=referral&utm_campaign=repository&utm_content=antigravity_body) (published launch commands for `antigravity-cli` and `antigravity-desktop`)
+- [Proxy for CLI tools](https://ipquay.com/articles/proxy-for-cli-tools/?utm_source=github&utm_medium=referral&utm_campaign=repository&utm_content=antigravity_body)
 - [Product reference](https://ipquay.com/llms-full.txt)
 
 IPquay is a dedicated-IP HTTPS network proxy. Antigravity keeps its official API endpoint and OAuth sign-in. IPquay provides no model API or OAuth relay.
@@ -46,7 +46,7 @@ Keep the `ipq` terminal open for the app session if the launcher holds the local
 
 ## Browser sign-in
 
-If Antigravity opens a sign-in page in the system browser, that request follows the browser route. Set the [IPquay Chrome extension](https://chromewebstore.google.com/detail/ipquay/jnkhekabjllfmokkhaomaobpfngfiakn) to the same country. In Selected sites mode, include the login and API domains. Check [IP Check](https://ipquay.com/ip-check).
+If Antigravity opens a sign-in page in the system browser, that request follows the browser route. Set the [IPquay Chrome extension](https://chromewebstore.google.com/detail/ipquay/jnkhekabjllfmokkhaomaobpfngfiakn) to the same country. In Selected sites mode, include the login and API domains. Check [IP Check](https://ipquay.com/ip-check?utm_source=github&utm_medium=referral&utm_campaign=repository&utm_content=antigravity_nav).
 
 See [troubleshooting](./troubleshooting.md) if the browser works and the terminal times out.
 

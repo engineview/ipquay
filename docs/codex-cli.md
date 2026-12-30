@@ -4,9 +4,9 @@ Route one Codex CLI session through your IPquay dedicated IP without changing gl
 
 Official pages:
 
-- [AI tools setup](https://ipquay.com/for-ai-tools)
-- [Codex CLI proxy setup for one project](https://ipquay.com/articles/codex-cli-proxy-setup/)
-- [Proxy for CLI tools](https://ipquay.com/articles/proxy-for-cli-tools/)
+- [AI tools setup](https://ipquay.com/for-ai-tools?utm_source=github&utm_medium=referral&utm_campaign=repository&utm_content=codex_cli_body)
+- [Codex CLI proxy setup for one project](https://ipquay.com/articles/codex-cli-proxy-setup/?utm_source=github&utm_medium=referral&utm_campaign=repository&utm_content=codex_cli_body)
+- [Proxy for CLI tools](https://ipquay.com/articles/proxy-for-cli-tools/?utm_source=github&utm_medium=referral&utm_campaign=repository&utm_content=codex_cli_body)
 
 ## Launch
 
@@ -48,7 +48,7 @@ A reply shows the model was reachable. A command the agent runs may have its own
 
 `ipq` respects `CODEX_HOME` and otherwise uses `~/.codex`. Opening a different directory does not automatically select a new account.
 
-If Codex opens a sign-in page in the system browser, set the IPquay Chrome extension to the same country and check [IP Check](https://ipquay.com/ip-check).
+If Codex opens a sign-in page in the system browser, set the IPquay Chrome extension to the same country and check [IP Check](https://ipquay.com/ip-check?utm_source=github&utm_medium=referral&utm_campaign=repository&utm_content=codex_cli_body).
 
 ## If the CLI fails to start
 

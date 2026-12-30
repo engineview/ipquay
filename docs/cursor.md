@@ -4,9 +4,9 @@ Start a new Cursor process through `ipq` so Chat uses your IPquay dedicated IP. 
 
 Official pages:
 
-- [AI tools setup](https://ipquay.com/for-ai-tools)
-- [Cursor proxy settings for the desktop editor](https://ipquay.com/articles/cursor-proxy-setup/)
-- [Proxy for CLI tools](https://ipquay.com/articles/proxy-for-cli-tools/)
+- [AI tools setup](https://ipquay.com/for-ai-tools?utm_source=github&utm_medium=referral&utm_campaign=repository&utm_content=cursor_body)
+- [Cursor proxy settings for the desktop editor](https://ipquay.com/articles/cursor-proxy-setup/?utm_source=github&utm_medium=referral&utm_campaign=repository&utm_content=cursor_body)
+- [Proxy for CLI tools](https://ipquay.com/articles/proxy-for-cli-tools/?utm_source=github&utm_medium=referral&utm_campaign=repository&utm_content=cursor_body)
 
 ## Launch
 
@@ -33,7 +33,7 @@ Open a new chat in an empty folder. Ask for a short reply without tools. A reply
 | Local development server | Connections to localhost stay on the computer |
 | Command on a remote host | The network on the host running the command |
 
-A browser window opened for sign-in follows its own proxy rules. Set the IPquay Chrome extension to the same country and check [IP Check](https://ipquay.com/ip-check). A browser IP check cannot confirm the editor’s public address.
+A browser window opened for sign-in follows its own proxy rules. Set the IPquay Chrome extension to the same country and check [IP Check](https://ipquay.com/ip-check?utm_source=github&utm_medium=referral&utm_campaign=repository&utm_content=cursor_body). A browser IP check cannot confirm the editor’s public address.
 
 Starting the local editor through `ipq` does not reconfigure a remote host.
 

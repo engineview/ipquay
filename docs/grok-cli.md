@@ -4,8 +4,8 @@ Route only Grok CLI through your IPquay dedicated IP. Other apps stay on the reg
 
 Official pages:
 
-- [AI tools setup](https://ipquay.com/for-ai-tools) (published launch command for `grok-cli`)
-- [Proxy for CLI tools](https://ipquay.com/articles/proxy-for-cli-tools/)
+- [AI tools setup](https://ipquay.com/for-ai-tools?utm_source=github&utm_medium=referral&utm_campaign=repository&utm_content=grok_cli_body) (published launch command for `grok-cli`)
+- [Proxy for CLI tools](https://ipquay.com/articles/proxy-for-cli-tools/?utm_source=github&utm_medium=referral&utm_campaign=repository&utm_content=grok_cli_body)
 - [Product reference](https://ipquay.com/llms-full.txt)
 
 The live setup page lists Grok Bot among supported editors and apps as well as Grok CLI. It currently publishes a launch command for the CLI target `grok-cli`. Run `ipq targets` to see which Grok entries your installed version supports. Do not guess a desktop target name.
@@ -26,7 +26,7 @@ Supported CLI launches on Apple Silicon (macOS 15+) use the system sandbox. On L
 
 ## Browser sign-in
 
-If Grok CLI opens a sign-in page in the system browser, that request follows the browser route. Set the [IPquay Chrome extension](https://chromewebstore.google.com/detail/ipquay/jnkhekabjllfmokkhaomaobpfngfiakn) to the same country and check [IP Check](https://ipquay.com/ip-check).
+If Grok CLI opens a sign-in page in the system browser, that request follows the browser route. Set the [IPquay Chrome extension](https://chromewebstore.google.com/detail/ipquay/jnkhekabjllfmokkhaomaobpfngfiakn) to the same country and check [IP Check](https://ipquay.com/ip-check?utm_source=github&utm_medium=referral&utm_campaign=repository&utm_content=grok_cli_nav).
 
 See [troubleshooting](./troubleshooting.md).
 
